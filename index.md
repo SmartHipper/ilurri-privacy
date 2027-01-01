@@ -4,12 +4,14 @@ title: iLurri Privacy Policy
 
 # iLurri Privacy Policy
 
+This policy covers the Android app. Using an iPhone? Read the [iPhone policy](iphone/).
+
 - **Effective date:** 1 December 2026
 - **App:** iLurri (Android, package `com.ilurri`)
 - **Developer:** Ryan Seet
 - **Contact:** ryanseetqx@gmail.com
 
-iLurri is a companion app for the Smart Hipper device ("your iLurri"). It helps you keep to
+iLurri is a companion app for the iLurri device ("your iLurri"). It helps you keep to
 the daily screen-time limits you set, and shows how you are doing on your phone and on the device.
 
 **The short version:** iLurri keeps your screen-time information on your phone. We do not

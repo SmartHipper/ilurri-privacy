@@ -1,5 +1,8 @@
 # ilurri-privacy
 
-The public privacy policy for the iLurri app (Google Play: com.ilurri).
-Published with GitHub Pages at https://smarthipper.github.io/ilurri-privacy/
-Source of truth: docs/privacy-policy.md in the main Smart Hipper repository.
+The public privacy policies for the iLurri app, published with GitHub Pages:
+
+| App | Address | Source of truth in the main iLurri repository |
+| --- | --- | --- |
+| Android (Google Play: com.ilurri) | https://smarthipper.github.io/ilurri-privacy/ | docs/privacy-policy.md |
+| iPhone (App Store: com.ilurri) | https://smarthipper.github.io/ilurri-privacy/iphone/ | docs/privacy-policy-iphone.md |
